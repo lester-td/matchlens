@@ -273,8 +273,8 @@ export default function PredictPage() {
                 <div className="space-y-3">
                   <StatBar label="BTTS" value={(prediction.additionalProbabilities?.btts ?? 0) * 100} />
                   <StatBar label="Over 2.5" value={(prediction.additionalProbabilities?.over?.["2.5"] ?? 0) * 100} />
-                  <StatBar label={`${prediction.homeTeam?.name} CS`} value={(prediction.additionalProbabilities?.clean_sheet_home ?? prediction.additionalProbabilities?.cleanSheetHome ?? 0) * 100} />
-                  <StatBar label={`${prediction.awayTeam?.name} CS`} value={(prediction.additionalProbabilities?.clean_sheet_away ?? prediction.additionalProbabilities?.cleanSheetAway ?? 0) * 100} />
+                  <StatBar label={`${prediction.homeTeam?.name} CS`} value={(prediction.additionalProbabilities?.cleanSheetHome ?? 0) * 100} />
+                  <StatBar label={`${prediction.awayTeam?.name} CS`} value={(prediction.additionalProbabilities?.cleanSheetAway ?? 0) * 100} />
                 </div>
               </div>
             </div>
